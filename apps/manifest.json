@@ -633,6 +633,19 @@
       ]
     },
     {
+      "id": "become-the-pharaoh",
+      "family": "TUT",
+      "type": "download",
+      "title": "Become the Pharaoh",
+      "description": "Become the Pharaoh is a wall-sized interactive mirror where a visitor steps in front of a camera and a life-size 3D Egyptian Pharaoh copies their movements in real time.",
+      "downloads": [
+        {
+          "version": "1",
+          "url": "https://drive.google.com/file/d/1mq_thqtvJJ-xCEQc4VwtWw40J2gqhEai/view?usp=drive_link"
+        }
+      ]
+    },
+    {
       "id": "canopic-jar",
       "family": "TUT",
       "type": "download",
