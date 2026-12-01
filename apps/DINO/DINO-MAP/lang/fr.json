@@ -100,8 +100,8 @@
       "notes": "Le petit crâne du Platéosaure contenait des dents dodues pour broyer des plantes. Son long cou mobile et ses membres antérieurs courts et musclés lui permettaient de manger des plantes haut perchées et le feuillage des arbres, lui donnant ainsi un avantage évolutionnaire. Il saisissait des végétaux dans ses pattes avant et a sans doute utilisé ses griffes acérées pour se défendre. Dinosaure bipède (à deux pattes), le Platéosaure était solidement planté sur ses puissants membres postérieurs, mais il marchait sur la pointe des pieds. Si ce dinosaure a un air de famille avec le grand Brachiosaure et d’autres sauropodes que vous avez vus auparavant, c’est que le Platéosaure est un prosauropode, soit un ancêtre des massives créatures à long cou qui peuplaient la Terre au Jurassique.",
       "meaning": "« Lézard plat »",
       "diet": "Herbivore/ omnivore",
-      "family": "Prosauropods",
-      "scientificName": "Prosauropods"
+      "family": "Prosauropodes",
+      "scientificName": "Prosauropodes"
     },
     "allosaurus": {
       "cat": "Terrestre",
@@ -292,8 +292,8 @@
       "notes": "L’un des tout premiers dinosaures à être découverts, on a d’abord pensé que l’Iguanodon était un lézard géant ou même la preuve de l’existence des dragons ! Les Iguanodons ont souvent été retrouvés en troupeaux, pérégrinant à travers les terres de Laurasie. Ils se déplaçaient à quatre pattes, mais étaient capable de se redresser sur leurs membres postérieurs pour se nourrir de plantes hautes et de feuillages d’arbre. Quand ils mastiquaient, leurs dents se rejoignaient complètement, ce qui était rare parmi les dinosaures et même encore les reptiles aujourd’hui. Le centre de leurs pattes antérieures était équipé d’une sorte de sabot qui leur permettait de marcher à quatre pattes et aussi d’un petit doigt articulé pour attraper des branches à la façon d’un pouce humain. Ce pouce était également armé d’un éperon en corne qui servait à se battre et se défendre.",
       "meaning": "« Dent d’iguane »",
       "diet": "Herbivore",
-      "family": "Ornithopods",
-      "scientificName": "Ornithopods"
+      "family": "Ornithopodes",
+      "scientificName": "Ornithopodes"
     },
     "dilophosaurus": {
       "cat": "Montagne",
@@ -346,7 +346,7 @@
     "pterodactyl": {
       "cat": "Terrestre & Ciel",
       "country": "Afrique & Europe",
-      "attributes": "Ailes formées par une membrane entre le doigt allongé et les membres postérieurs Wings formed by a cutaneous and muscular membrane extending from its elongated fourth finger to its hind limbs",
+      "attributes": "Ailes formées par une membrane entre le doigt allongé et les membres postérieurs",
       "habitat": "Terrestre & Ciel",
       "reproduction": "Ovipare",
       "notes": "Pterodactylus fut le premier ptérosaure à être nommé et identifié comme un reptile volant, et l’un des tout premiers reptiles préhistoriques jamais découverts. C’était un carnivore généraliste qui se nourrissait probablement d’une grande variété d’invertébrés et de vertébrés. Comparé à d’autres genres célèbres comme Pteranodon ou Quetzalcoatlus, Pterodactylus était un ptérosaure de petite taille, et il a également vécu bien plus tôt.",
@@ -370,14 +370,14 @@
     "morosintrepidus": {
       "cat": "Terrestre",
       "country": "Amérique du Nord",
-      "attributes": "L’un des plus petits tyrannosauroïdes connus One of the smallest tyrannosauroids to have ever existed",
+      "attributes": "L’un des plus petits tyrannosauroïdes connus",
       "habitat": "Terrestre",
       "reproduction": "Ovipare",
       "notes": "Moros est un petit tyrannosauroïde qui vivait dans l’Utah pendant le Crétacé tardif. Il représente l’un des premiers matériaux diagnostiqués pour cette famille en Amérique du Nord. Son corps élancé et ses os de pied fins étaient proches de ceux des ornithomimidés, un autre groupe de dinosaures rapides.",
       "meaning": "« Intrépide »",
       "diet": "Carnivore",
-      "family": "Tyrannosauroid",
-      "scientificName": "Tyrannosauroid"
+      "family": "Tyrannosauroïdes",
+      "scientificName": "Tyrannosauroïdes"
     },
     "liliensternus": {
       "cat": "Terrestre",
@@ -452,10 +452,10 @@
       "scientificName": "Stegosauridae"
     },
     "coelophysis": {
-      "cat": "Terrestrial",
+      "cat": "Terrestre",
       "country": "Amérique du Nord, Afrique",
       "attributes": "Un cou, une queue et des pattes postérieures longs",
-      "habitat": "Terrestrial",
+      "habitat": "Terrestre",
       "reproduction": "Ovipare",
       "notes": "La petite créature face à vous est bien plus importante qu’elle ne le paraît. Elle compte parmi les premiers dinosaures sur Terre et marque le début de l’ère des ‘Terribles Lézard’, traduction du grec ‘deinos’ et ‘saûros’ qui a donné le mot dinosaure. L’évolution de cette nouvelle espèce lui a donné de grands avantages. Au lieu d’être à sang froid – donc dépendant des températures extérieures pour maintenir sa température corporelle -, elle pouvait réguler sa propre température corporelle (endothermique) et pouvait de ce fait chasser de jour comme de nuit. Sa capacité à marcher sur ses pattes postérieures a libéré ses membres antérieurs, lui permettant de saisir ses proies et de les dévorer impitoyablement avec sa grande mâchoire et ses dents aiguisées. Le Coelophysis est l’un des plus anciens dinosaures et il a littéralement changé la face du monde. Et parce qu’il vivait avant que la Pangée - le supercontinent unique - n’éclate, ses descendants n’ont pas eu besoin de bateaux ni d’avions pour se disperser dans le monde entier!",
       "meaning": "« Forme creuse »",

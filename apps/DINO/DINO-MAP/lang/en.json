@@ -94,7 +94,7 @@
     "plateosaurus": {
       "cat": "Terrestrial",
       "country": "Europe, Greenland, North America",
-      "attributes": "Le premier des dinosaures géants",
+      "attributes": "The first of the giant dinosaurs",
       "habitat": "Terrestrial",
       "reproduction": "Laying eggs",
       "notes": "Plateosaurus small skull contained plump plant-crushing teeth. Its long mobile neck and short, muscular forelimbs allowed it to eat taller plants and trees, thus giving it an evolutionary advantage. It grasped vegetation with its hands, and may have used its sharp claws for defense. A bipedal (two-legged) dinosaur, Plateosaurus stood on powerful hind limbs, yet walked on its toes. If this dinosaur looks familiar to the larger Brachiosaurus and other sauropods that you have seen before that is because Plateosaurus is a prosauropod, or an ancient relative of the massive longnecked creatures that roamed the earth in the Jurassic Period.",
@@ -230,7 +230,7 @@
       "habitat": "Swamps",
       "reproduction": "Laying eggs",
       "notes": "Dimetrodon was an apex predator during the last phase of the Paleozoic Era, which came before the Age of Dinosaurs in the Mesozoic Era. Compact and strong,Dimetrodon feasted on fish and reptiles with its many sized teeth in its powerful jaw. Dimetrodon’s most distinguishing feature was its tall back sail formed by long spines connected to its vertebrae. Once thought to control body temperature, the sail was most likely used to attract mates and to deter predators. Although it is often mistaken for a dinosaur, Dimetrodon is actually a closer relative to mammals like us!",
-      "meaning": "« Deux tailles de dents »",
+      "meaning": "« Two sizes of teeth »",
       "diet": "Carnivore",
       "family": "Sphenacodontidae",
       "scientificName": "Sphenacodontidae"
@@ -346,7 +346,7 @@
     "pterodactyl": {
       "cat": "Terrestrial & Sky",
       "country": "Africa & Europe",
-      "attributes": "Ailes formées par une membrane entre le doigt allongé et les membres postérieurs Wings formed by a cutaneous and muscular membrane extending from its elongated fourth finger to its hind limbs",
+      "attributes": "Wings formed by a cutaneous and muscular membrane extending from its elongated fourth finger to its hind limbs",
       "habitat": "Terrestrial & Sky",
       "reproduction": "Laying eggs",
       "notes": "Pterodactylus was the first pterosaur to be named and identified as a flying reptile and one of the first prehistoric reptiles to ever be discovered. Pterodactylus was a generalist carnivore that probably fed on a variety of invertebrates and vertebrates. It was a small pterosaur compared to other famous genera such as Pteranodon and Quetzalcoatlus, and it also lived earlier.",
@@ -362,7 +362,7 @@
       "habitat": "Terrestrial",
       "reproduction": "Laying eggs",
       "notes": "Aliwalia’s story fascinates us because it is a case of mistaken identity – as well as an example of how paleontologists are still learning about the ancient past. Initially identified by just two bone fragments, scientists thought Aliwalia was another Herbivore (plant eating) dinosaur named Eucnemesaurus. Further investigation, however, revealed that this massive dinosaur for its time was actually a carnivorous dinosaur and one of the earliest dinosaurs to ever appear! The work of paleontologists (scientists who study the ancient past) never ends, and they are always trying to decipher the mysteries that of the dinosaurs that are embedded in rock across the planet.",
-      "meaning": "« De la réserve de Aliwal »",
+      "meaning": "« From the Aliwal reserve »",
       "diet": "Carnivore",
       "family": "N/A",
       "scientificName": "N/A"
@@ -370,7 +370,7 @@
     "morosintrepidus": {
       "cat": "Terrestrial",
       "country": "North America",
-      "attributes": "L’un des plus petits tyrannosauroïdes connus One of the smallest tyrannosauroids to have ever existed",
+      "attributes": "One of the smallest tyrannosauroids to have ever existed",
       "habitat": "Terrestrial",
       "reproduction": "Laying eggs",
       "notes": "Moros is a genus of small tyrannosauroid theropod dinosaur that lived during the Late Cretaceous period in what is now Utah, represents one of the earliest known diagnostic tyrannosauroid material from North America. Moros was a small-bodied, cursorial tyrannosauroid. The foot bones were extremely slender, with metatarsal proportions found to be more similar to ornithomimids than to other Late Cretaceous tyrannosauroids.",
@@ -406,11 +406,11 @@
     "coloradisaurus": {
       "cat": "Terrestrial",
       "country": "Argentina",
-      "attributes": "Quadrupède, mais souvent bipède",
+      "attributes": "Quadruped, but often bipedal",
       "habitat": "Terrestrial",
       "reproduction": "A",
       "notes": "Coloradisaurus is a genus of early sauropod dinosaurs. An omnivore dinosaur, it ate both meat and plants, which increased its chance for survival. Discovered in the Colorado mountain range of Argentina, this dinosaur’s naming gives us some insight into the scientific process of naming new discoveries: When it was discovered in 1978, it was originally named Coloradia, but this name had already been designated to a moth; so the name was changed. Adding to the naming lottery, Coloradisaurus is thought by some scientists to be an adult specimen of Mussaurus that was only discovered an infant and juvenile specimens.",
-      "meaning": "« Lézard de Los Colorados »",
+      "meaning": "« Lizard of Los Colorados »",
       "diet": "Omnivore",
       "family": "Massospondylidae",
       "scientificName": "Massospondylidae"
@@ -453,7 +453,7 @@
     },
     "coelophysis": {
       "cat": "Terrestrial",
-      "country": "Noord-Amerika, Afrika",
+      "country": "North America, Africa",
       "attributes": "et minces",
       "habitat": "Terrestrial",
       "reproduction": "Laying eggs",
