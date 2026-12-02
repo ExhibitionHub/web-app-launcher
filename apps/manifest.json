@@ -269,6 +269,20 @@
       "idleTimeoutSec": 90
     },
     {
+      "id": "become-the-artwork",
+      "family": "AOTB",
+      "type": "download",
+      "title": "Become The Artwork",
+      "description": "Become the Artwork is an offline, full-screen interactive kiosk where up to four visitors copy the pose of a Nathan Sawaya sculpture in front of a camera, get scored on how closely they match, and see a final score.",
+      "downloads": [
+        {
+          "version": "1",
+          "url": "https://drive.google.com/file/d/1x12hmQbwP-PjFammHEsjuOOkIqJSRw1K/view?usp=drive_link",
+          "developer": "Bhavesh"
+        }
+      ]
+    },
+    {
       "id": "masterpiece-wall",
       "family": "AOTB",
       "type": "download",
