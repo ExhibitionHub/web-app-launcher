@@ -767,6 +767,11 @@
       "description": "The TuT Hub is a single local server for the mini PC. It serves a launcher page with buttons for Family Tree, Timeline, Magic Amulet and Photo Gallery over HTTPS, and opens it in a locked kiosk window so every screen can run the exhibits from one address.",
       "downloads": [
         {
+          "version": "2",
+          "url": "https://drive.google.com/file/d/15mlGmiOSwO6qwNRwowvdOF6v2BpFW6_w/view?usp=drive_link",
+          "developer": "Bhavesh"
+        },
+        {
           "version": "1",
           "url": "https://drive.google.com/file/d/11LNti8B7uXek4f6FXovzgnGdwLwuV6sl/view?usp=drive_link",
           "developer": "Bhavesh"
