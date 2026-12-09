@@ -356,6 +356,11 @@
       "description": "Dinos Alive is an interactive kiosk where a webcam tracks a visitor’s head, face, hands and jumps, and a 3D dinosaur on screen copies every move in real time, including a roar when they open their mouth. Each visit ends with a 10-second souvenir video of their dino, which they download on their phone by scanning a QR code, available for 7 days.",
       "downloads": [
         {
+          "version": "1.9",
+          "url": "https://drive.google.com/file/d/1W11px3Z2Mdgmj90UVsd3swKlERRWx3f5/view?usp=drive_link",
+          "developer": "Bhavesh"
+        },
+        {
           "version": "1.8",
           "url": "https://drive.google.com/file/d/17s6hTcSj3oCBZ0jVhhMOFKGZaSWRmToz/view?usp=drive_link",
           "developer": "Bhavesh"
